@@ -1,0 +1,4 @@
+[submodule "starter/group-fund"]
+	path = starter/group-fund
+	url = https://github.com/hex2k6/CNTT3_AIDD_Session08_InClass.git
+	branch = group-fund
